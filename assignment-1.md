@@ -15,10 +15,10 @@ Questions for this assignment
 
 \$1,802.00
 
-!(Screen Shot 2020-04-16 at 4.30.05 PM.png)
+![Answer 1](Screen Shot 2020-04-16 at 4.30.05 PM.png)
 
 ## Which paid keyword or phrase is the weakest performer? Justify your answer using the data you see.
 
 Google Backback is the weakest performer based upon the following criteria: the lowest average session duration (table sorted by this parameter), low number of pages per session, and relatively high bounce rate.
 
-!(Screen Shot 2020-04-16 at 4.35.26 PM.png)
+![Answer 2]((Screen Shot 2020-04-16 at 4.35.26 PM.png)
