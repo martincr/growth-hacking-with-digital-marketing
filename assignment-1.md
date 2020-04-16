@@ -13,8 +13,12 @@ Questions for this assignment
 
 ## How much revenue was generated from users on mobile devices during the past month?
 
-\$389.85(71.41%)
+\$1,802.00
+
+!(Screen Shot 2020-04-16 at 4.30.05 PM.png)
 
 ## Which paid keyword or phrase is the weakest performer? Justify your answer using the data you see.
 
-Google Stickers is the weakest performer. Only one user acquired, only one session, and the lowest average session duration.
+Google Backback is the weakest performer based upon the following criteria: the lowest average session duration (table sorted by this parameter), low number of pages per session, and relatively high bounce rate.
+
+!(Screen Shot 2020-04-16 at 4.35.26 PM.png)
