@@ -1,0 +1,20 @@
+# Assignment: Show Off Some of Your New Skills: Search Engine Marketing (SEM) Focus
+
+In Maja’s practicum, you saw her analyze custom date ranges, see which devices an audience uses, and review the effectiveness of paid search keywords. These skills are required for jobs like Search Engine Marketing Specialists. Let’s see you put some of your new skills into action.
+
+To begin, get access to Google’s Merchandise Store analytics account. (Need help?)
+
+Now, change the timeframe you’re analyzing from the default window to the past month.
+
+- For Question 1: Navigate to Audience → Mobile → Overview
+- For Question 2: Navigate to Acquisition → Campaigns → Paid Keywords
+
+Questions for this assignment
+
+## How much revenue was generated from users on mobile devices during the past month?
+
+\$389.85(71.41%)
+
+## Which paid keyword or phrase is the weakest performer? Justify your answer using the data you see.
+
+Google Stickers is the weakest performer. Only one user acquired, only one session, and the lowest average session duration.
